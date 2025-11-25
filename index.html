@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALShrouk</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+    <link rel="icon" href="images/logo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body style="background-color:#f5f3eb;">
+    <header>
+            <div class="container">
+                <div class="header-content">
+                    <a href="index.html" class="brand">offee ALShrouk</a>
+
+            <!-- Start nav -->
+                <nav>
+                    <ul id="links">
+                        <li><a href="login.html">Sin In</a></li>
+                        <li><a href="register.html">Sin Up</a></li>
+                    </ul><!-- /links -->
+
+                    <ul id="user_info">
+                        <li><a href="#" id="user"></a></li>
+
+                        <li class="cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                            <span class="badge" style="display: block;">6</span>
+                            <div class="veiwProduct" style="display: block;">
+                                <div><p>iPhone : 16 Pro Max</p><p>iPhone : 16 Pro Max</p><p>iPhone : 16 Pro Max</p><p>iPhone : 16 Pro Max</p><p>iPhone : 16 Pro Max</p><p>iPhone : 16 Pro Max</p></div>
+                                <a href="cartProducts.html" style="background-color: green;">Veiw All Products</a>
+                            </div><!-- /veiwProduct -->
+                        </li><!-- /cart -->
+                        <li><a href="#" id="logout">LogOut</a></li>
+                    </ul><!-- /user-info -->
+                </nav>
+            <!-- End nav -->
+
+                </div><!-- /header-content -->
+            </div><!-- /container -->
+        </header>
+                  
+              
+    
+    <!--?-- /////////////////////////////////...............section-1............/////////////////////// ---->
+<a class="out" id="out" href="#" style="display: none;"><i class="fa-solid fa-house-crack fa-bounce"></i></a>
+
+    <!-- Start section 1 -->
+        <section class="home">
+            <div class="container">
+                <h2 class="adders_product" style="color: black;">drinks coffee</h2>
+
+                <div class="products">
+        
+            <div class="product-item">
+                        <img src="images/photo-1533776992670-a72f4c28235e.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">cup coffee</h2>
+                            <p>"An elegant coffee cup with a simple and practical design, crafted with high-quality materials to ensure a comfortable drinking experience. It features an attractive color and excellent heat retention, making it ideal for daily use or office settings."</p>
+                            <span style="color: chocolate; font-size: 20px;">Price:80$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(1)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/photo-1630783098843-956335ee5275.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;" >Black coffee mag</h2>
+                            <p>"A sleek black coffee mug designed with a modern and minimalist look. Crafted from durable material, it offers a comfortable grip and excellent heat retention. Its matte black finish adds a touch of elegance, making it perfect for home, office, or gifting."</p>
+                            <span style="color: chocolate; font-size: 20px;">Price:150$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(2)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/premium_photo-1723559972702-2659e41dbb5b.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">Coffee</h2>
+                            <p>"A rich, aromatic coffee with a bold flavor, perfect for energizing your day or enjoying a relaxing moment."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:100$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(3)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/premium_photo-1669687924558-386bff1a0469.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">espresso</h2>
+                            <p>"Espresso is a strong, concentrated coffee with a rich aroma and intense flavor, served in a small cup for a quick, energizing boost."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:120$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(4)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/photo-1580661869408-55ab23f2ca6e.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">americano</h2>
+                            <p>"Americano is a smooth coffee made by adding hot water to espresso, offering a milder flavor with a rich aroma, perfect for a relaxed coffee experience."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:200$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(5)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/photo-1618576230663-9714aecfb99a.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">mocha coffee</h2>
+                            <p>"Mocha coffee is a delightful blend of rich espresso, chocolate, and steamed milk, offering a sweet, creamy, and indulgent flavor."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:250$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(6)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/photo-1570968915860-54d5c301fa9f.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">latte</h2>
+                            <p>"Latte is a smooth and creamy coffee made with espresso and steamed milk, offering a mild flavor and velvety texture, perfect for a comforting coffee break."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:300$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(7)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/photo-1577968897966-3d4325b36b61.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">flat white</h2>
+                            <p>"Flat White is a smooth espresso-based coffee with velvety steamed milk, offering a strong coffee flavor balanced with creamy texture."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:250$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(8)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/photo-1517701550927-30cf4ba1dba5.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">macchiato</h2>
+                            <p>"Macchiato is a bold espresso topped with a small amount of frothy milk, offering a strong coffee flavor with a touch of creaminess."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:390$</span>
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(9)">Add To Cart</button>
+                        </div>
+
+                    </div>
+         
+        
+            <div class="product-item">
+                        <img src="images/premium_photo-1692912807667-3bb177ca4614.avif" alt="">
+
+                        
+                        <div class="product-desc">
+                            <h2 style="font-size: 25px;color: rgb(5, 5, 5);text-transform: capitalize;">affogato</h2>
+                            <p>"Affogato is a delicious dessert coffee featuring a shot of hot espresso poured over a scoop of creamy vanilla ice cream, creating a perfect blend of rich and sweet flavors."</p>
+                            <span style="color: chocolate; font-size: 20px;">price:400$</span>.
+                        </div><!-- /product-desc -->
+                        
+
+                        <div class="product-action">
+                            <i class="fa-solid fa-heart"></i>
+                            <button class="add_to_cart" onclick="addToCart(10)">Add To Cart</button>
+                        </div>
+
+                    </div>
+        </div><!-- /products -->
+            </div><!-- /container -->
+        </section><!-- /home -->
+        <marquee style="background: -webkit-linear-gradient(210deg, rgba(159, 155, 95, 0.98), #9a9393);  color: white; margin-top: 35px; padding: 8px;"> "Enjoy your perfect coffee moment with our premium coffee cups — sleek, durable, and designed for ultimate comfort. Order now and elevate your coffee experience! ☕ Call us: 01208187764"</marquee>
+
+    <!-- End section 1 -->
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script src="js/user.js"></script>
+
+
+</html>
